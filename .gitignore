@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Datos extraídos (no versionados)
+data/
+logs/
+
+# IDEs
+.vscode/
+.idea/
+*.DS_Store
